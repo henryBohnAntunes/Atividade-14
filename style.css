@@ -1,0 +1,92 @@
+/* Paleta amarela e layout clean */
+:root {
+  --yellow-100: #FFF9E6;
+  --yellow-300: #FFD54F;
+  --yellow-500: #FFC107;
+  --text: #2E2E2E;
+  --muted: rgba(46,46,46,0.6);
+  --card-border: rgba(0,0,0,0.06);
+  --success: #4CAF50;
+  --danger: #E53935;
+}
+body {
+  background: var(--yellow-100);
+  color: var(--text);
+  font-family: 'Inter', 'Roboto', Arial, sans-serif;
+  margin: 0;
+}
+.menu {
+  background: var(--yellow-300);
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.menu h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+.menu ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+.menu a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+.menu a:hover {
+  color: var(--yellow-500);
+}
+main {
+  padding: 2rem;
+}
+.btn {
+  background: var(--yellow-500);
+  color: var(--text);
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn:hover {
+  background: var(--yellow-300);
+}
+input, select, textarea {
+  border: 1px solid var(--card-border);
+  border-radius: 4px;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  width: 100%;
+  font-size: 1rem;
+}
+label {
+  font-weight: 500;
+  margin-bottom: 0.2rem;
+  display: block;
+}
+.form-card {
+  background: #fff;
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 2rem;
+  max-width: 400px;
+  margin: 2rem auto;
+}
+.success {
+  color: var(--success);
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+.error {
+  color: var(--danger);
+  font-weight: bold;
+  margin-bottom: 1rem;
+}

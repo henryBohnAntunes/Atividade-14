@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Gerenciamento de Tarefas (Kanban)</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .kanban-board {
+      display: flex;
+      gap: 2rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+    .kanban-col {
+      background: #fff;
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      min-width: 320px;
+      padding: 1rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    .kanban-col h3 {
+      text-align: center;
+      color: var(--yellow-500);
+      margin-top: 0;
+    }
+    .task-card {
+      background: var(--yellow-100);
+      border-left: 6px solid var(--yellow-500);
+      border-radius: 6px;
+      margin-bottom: 1.2rem;
+      padding: 1rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+      position: relative;
+    }
+    .task-card[data-prioridade="alta"] { border-left-color: var(--danger); }
+    .task-card[data-prioridade="media"] { border-left-color: var(--yellow-500); }
+    .task-card[data-prioridade="baixa"] { border-left-color: var(--success); }
+    .task-actions {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 0.5rem;
+    }
+    .chip {
+      display: inline-block;
+      padding: 0.2em 0.7em;
+      border-radius: 1em;
+      font-size: 0.9em;
+      margin-right: 0.5em;
+      background: var(--yellow-300);
+      color: var(--text);
+    }
+    .chip.alta { background: var(--danger); color: #fff; }
+    .chip.media { background: var(--yellow-500); }
+    .chip.baixa { background: var(--success); color: #fff; }
+    .chip.setor { background: var(--muted); color: #fff; }
+    .chip.usuario { background: var(--yellow-100); color: var(--text); border: 1px solid var(--yellow-500); }
+  </style>
+</head>
+<body>
+  <nav class="menu">
+    <h1>Kanban Indústria</h1>
+    <ul>
+      <li><a href="index.html">Menu Principal</a></li>
+      <li><a href="cadastro_usuario.html">Cadastro de Usuário</a></li>
+      <li><a href="cadastro_tarefa.html">Cadastro de Tarefa</a></li>
+    </ul>
+  </nav>
+  <main>
+    <h2>Gerenciamento de Tarefas</h2>
+    <div class="kanban-board">
+      <div class="kanban-col" id="col-afazer">
+        <h3>A Fazer</h3>
+        <div id="tarefas-afazer"></div>
+      </div>
+      <div class="kanban-col" id="col-fazendo">
+        <h3>Fazendo</h3>
+        <div id="tarefas-fazendo"></div>
+      </div>
+      <div class="kanban-col" id="col-pronto">
+        <h3>Pronto</h3>
+        <div id="tarefas-pronto"></div>
+      </div>
+    </div>
+    <div id="modal" style="display:none;"></div>
+  </main>
+  <script src="kanban.js"></script>
+</body>
+</html>

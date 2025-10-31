@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Tarefa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="menu">
+    <h1>Kanban Indústria</h1>
+    <ul>
+      <li><a href="index.html">Menu Principal</a></li>
+      <li><a href="cadastro_usuario.html">Cadastro de Usuário</a></li>
+      <li><a href="kanban.html">Gerenciamento de Tarefas</a></li>
+    </ul>
+  </nav>
+  <main>
+    <form class="form-card" id="formTarefa">
+      <h2>Cadastro de Tarefa</h2>
+      <div id="msg"></div>
+      <label for="usuario">Usuário Responsável</label>
+      <select id="usuario" name="usuario" required>
+        <option value="">Selecione...</option>
+      </select>
+      <label for="descricao">Descrição</label>
+      <textarea id="descricao" name="descricao" required></textarea>
+      <label for="setor">Setor</label>
+      <input type="text" id="setor" name="setor" required>
+      <label for="prioridade">Prioridade</label>
+      <select id="prioridade" name="prioridade" required>
+        <option value="">Selecione...</option>
+        <option value="baixa">Baixa</option>
+        <option value="media">Média</option>
+        <option value="alta">Alta</option>
+      </select>
+      <button class="btn" type="submit">Cadastrar</button>
+    </form>
+  </main>
+  <script src="tarefa.js"></script>
+</body>
+</html>

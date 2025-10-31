@@ -1,0 +1,27 @@
+# DER - Diagrama Entidade-Relacionamento (texto)
+
+Entidades:
+
+1. users
+   - id (PK, int, auto_increment)
+   - nome (varchar, not null)
+   - email (varchar, not null, unique)
+
+2. tasks
+   - id (PK, int, auto_increment)
+   - user_id (FK, int, not null, references users(id))
+   - descricao (text, not null)
+   - setor (varchar, not null)
+   - prioridade (enum: baixa, media, alta, not null)
+   - data_cadastro (datetime, not null)
+   - status (enum: 'a fazer', 'fazendo', 'pronto', not null)
+
+Relacionamentos:
+- 1 usuário pode ter muitas tarefas
+- Uma tarefa pertence a 1 usuário
+
+Sugestão de desenho para exportar em JPG (use draw.io ou diagrams.net):
+
+[users] 1---N [tasks]
+
+Campos obrigatórios, PK e FK indicados.

@@ -1,0 +1,23 @@
+# Diagrama de Caso de Uso (texto)
+
+Atores:
+- Usuário
+
+Casos de uso:
+- Cadastrar usuário
+- Cadastrar tarefa
+- Editar tarefa
+- Excluir tarefa
+- Visualizar tarefas (kanban)
+- Alterar status/prioridade da tarefa
+
+Sugestão de desenho para exportar em JPG (use draw.io ou diagrams.net):
+
+[Usuário] --- (Cadastrar usuário)
+         |--- (Cadastrar tarefa)
+         |--- (Editar tarefa)
+         |--- (Excluir tarefa)
+         |--- (Visualizar tarefas)
+         |--- (Alterar status/prioridade)
+
+Todos os casos de uso se conectam ao ator Usuário.
